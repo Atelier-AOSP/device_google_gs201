@@ -52,7 +52,8 @@ BOARD_KERNEL_CMDLINE += \
     binder.impl=rust \
     at24.write_timeout=100 \
     log_buf_len=1024K \
-    android_arch_task_struct_size=784
+    android_arch_task_struct_size=784 \
+    irqchip.gicv3_pseudo_nmi=1
 
 TARGET_NO_BOOTLOADER := true
 BOARD_PREBUILT_BOOTIMAGE := $(wildcard $(TARGET_KERNEL_DIR)/boot.img)
